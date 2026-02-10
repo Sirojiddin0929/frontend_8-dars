@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo Dashboard</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div id="app">
+    <section id="todoCard" class="todo-card theme-sky">
+      <header class="todo-header">
+        <div class="todo-title">
+          <span class="todo-icon">🗒</span>
+          <h1>My Todo List</h1>
+        </div>
+        <select id="themeSelect">
+          <option value="sky">sky</option>
+          <option value="mink">mink</option>
+          <option value="dark">dark</option>
+        </select>
+      </header>
+
+      <div class="todo-input-row">
+        <input type="text" id="addInput" placeholder="Add new...">
+        <button id="addButton">+ Add</button>
+      </div>
+
+      <div class="todo-tools-row">
+        <input type="search" id="searchInput" placeholder="Search...">
+        <select id="filterSelect">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+
+      <ul id="todoList" class="todo-list"></ul>
+
+      <hr class="todo-divider">
+      <p id="todoTotal" class="todo-total">Total: 0</p>
+
+      <div class="todo-actions">
+        <button id="setAllCompleted">Set All Completed</button>
+        <button id="setAllActive">Set All Active</button>
+        <button id="clearCompleted">Clear Completed</button>
+        <button id="clearAll">Clear All</button>
+      </div>
+    </section>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

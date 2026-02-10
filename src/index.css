@@ -9,7 +9,18 @@ body {
   align-items: center;
   justify-content: center;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: radial-gradient(circle at top, #f7e1ff 0%, #f6faff 45%, #ffffff 100%);
+  background-color: hsl(204, 70%, 53%);
+  animation: rang-almash 10s infinite alternate;
+}
+
+@keyframes rang-almash {
+  0%   { background-color: red; }
+  20%  { background-color: orange; }
+  40%  { background-color: yellow; }
+  60%  { background-color: green; }
+  80%  { background-color: blue; }
+  100% { background-color: purple; }
+  
 }
 
 select,
